@@ -1,0 +1,7 @@
+numpy
+scipy
+pandas
+matplotlib
+h5py
+PySide6-Essentials
+pyinstaller>=6.16
